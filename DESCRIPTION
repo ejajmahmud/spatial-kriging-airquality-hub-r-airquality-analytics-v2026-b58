@@ -1,0 +1,5 @@
+Package: spatial.kriging.airquality.hub.r.airquality.analytics.v2026.b58
+Title: Spatial Kriging Air Quality & Climate Analytics Intelligence Hub
+Version: 0.1.0
+Description: R Plumber and Shiny GIS analytics service ingesting PM2.5, PM10, NOx, and ozone metrics with spatial Kriging geostatistical interpolation heatmaps and anomaly alerts
+Imports: plumber
